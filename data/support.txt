@@ -1,0 +1,90 @@
+Company Support & Policy Guide
+
+1. General Information
+Welcome to our support system. We are committed to providing clear and helpful assistance to all users.
+
+Our support team is available Monday through Friday from 9:00 AM to 6:00 PM (CET). We aim to respond to all inquiries within 24 hours.
+
+---
+
+2. Refund Policy
+Customers are eligible for a full refund within 30 days of purchase.
+
+To request a refund, users must provide:
+- Order ID
+- Email used during purchase
+- Reason for refund
+
+Refunds will be processed within 5 to 10 business days after approval.
+
+Refunds are not available for:
+- Digital products after download
+- Services that have already been fully delivered
+
+---
+
+3. Subscription & Billing
+Our service operates on a monthly subscription model.
+
+Subscriptions are automatically renewed unless canceled at least 48 hours before the next billing cycle.
+
+If a payment fails, the system will retry the payment up to 3 times before suspending the account.
+
+Users can update their payment method at any time from their account settings.
+
+---
+
+4. Technical Support
+If you experience technical issues, you can contact our support team via:
+- Email: support@company.com
+- Live chat on our website
+
+Common issues include:
+- Login problems
+- Payment failures
+- API access errors
+
+We recommend checking our FAQ before contacting support.
+
+---
+
+5. Data & Privacy
+We take user privacy seriously.
+
+All user data is stored securely and is not shared with third parties without consent.
+
+Users can request deletion of their data at any time by contacting support.
+
+We comply with GDPR regulations for all users in the European Union.
+
+---
+
+6. API Usage
+Our API allows developers to integrate our services into their applications.
+
+Key points:
+- Rate limit: 100 requests per minute
+- Authentication is required via API keys
+- Abuse or excessive usage may result in suspension
+
+API documentation is available on our developer portal.
+
+---
+
+7. Cancellation Policy
+Users can cancel their subscription at any time from their account settings.
+
+After cancellation:
+- Access continues until the end of the billing period
+- No partial refunds are issued for unused time
+
+---
+
+8. Contact Information
+For any questions, please contact us:
+
+Email: support@company.com  
+Phone: +34 123 456 789  
+Support Hours: Monday–Friday, 9:00 AM – 6:00 PM (CET)
+
+We aim to provide fast and helpful responses to all inquiries.
