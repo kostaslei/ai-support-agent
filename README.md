@@ -51,7 +51,7 @@ Question → Retrieve → LLM → Answer
 
 ## 📦 Project Structure
 
-´´´
+```
 ai-support-agent/
 │
 ├── app/
@@ -72,7 +72,7 @@ ai-support-agent/
 │
 ├── requirements.txt
 └── README.md
-´´´
+```
 
 ---
 
@@ -87,57 +87,57 @@ cd ai-support-agent
 
 ### 2. Create virtual environment
 
-´´´
+```
 python -m venv venv
 source venv/bin/activate
-´´´
+```
 
 ### 3. Install dependencies
 
-´´´
+```
 pip install -r requirements.txt
-´´´
+```
 
 ### 4. Set your API key
 
-´´´
+```
 export OPENAI_API_KEY="your_api_key_here"
-´´´
+```
 
 ### 5. Run the server
 
-´´´
+```
 uvicorn app.main:app --reload
-´´´
+```
 
 ### 6. Open API docs
 
-´´´
+```
 http://127.0.0.1:8000/docs
-´´´
+```
 
 ---
 
 ## 🧪 Example Usage
 ### Upload document
 
-Use ***/upload*** endpoint to upload a ***.txt*** file.
+Use ```/upload``` endpoint to upload a ```.txt``` file.
 
 ---
 
 ## Ask a question
 
-POST ***/ask***
+POST ```/ask```
 
-´´´json
+```json
 {
   "question": "What is the refund policy?"
 }
-´´´
+```
 
 ### Example response
 
-´´´json
+```json
 {
   "answer": "Customers are eligible for a full refund within 30 days of purchase...",
   "sources": [
@@ -146,7 +146,7 @@ POST ***/ask***
     }
   ]
 }
-´´´
+```
 
 ---
 
